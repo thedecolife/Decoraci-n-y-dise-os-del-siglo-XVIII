@@ -1,1 +1,2 @@
-# Decoraci-n-y-dise-os-del-siglo-XVIII
+# Decoración-y-diseños-del-siglo-XVIII
+Las primeras máquinas de tallar madera no podían reproducir los delicados diseños del siglo XVIII, pero la demanda de muebles más toscos tampoco incentivó a los fabricantes a mejorarlos. A mediados del siglo XIX cambiaron los hábitos de compra del público inglés: las mujeres comenzaron a elegir el mobiliario del hogar, antes reservado a las decisiones del marido. Según el autor, la preferencia por muebles prácticos contribuyó al aspecto severo de la decoración victoriana.
